@@ -61,7 +61,7 @@ const Navbar = () => {
                   AI Health <span className="text-blue-400">Intelligence</span>
                 </span>
                 <span className="badge-pill bg-blue-500/20 text-blue-300 border border-blue-400/30 text-[10px] px-2 py-0.5">
-                  RESEARCH v2.0
+                  SMART
                 </span>
               </div>
               <p className="text-[11px] text-slate-400 hidden sm:block">Diabetes Risk Prediction & Explainable AI System</p>
